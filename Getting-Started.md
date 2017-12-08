@@ -22,7 +22,7 @@ To use the main generator simply enter
 ```
 ## Demo
 
-!(Demo)[/images/cse-generator-demo.gif]
+[[images/cse-generator-demo.gif]]
 
 ## Using Sub Generators
 If you want to use any of the sub generators individually simply add a : and the name of the desired sub generator.  For example to create a project type
