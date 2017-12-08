@@ -1,13 +1,26 @@
-[[[images/sidebar-logo-vs-os-horizontal.png|alt="OutSystems Extension"]]](https://marketplace.visualstudio.com/items?itemName=outsystems.OutSystemsExt)
+[[[images/sidebar-logo-bot-vs-horizontal.png|alt="CSE Bot Yoeman Generator"]]](https://github.com/joalmeid/generator-csebot)
 
 Documentation
 ===============
 
  - [[Home]]
  - [[Getting Started]]
+ - [[Details]]
+ - [[Release Notes]]
 
 ### Bot Framework
-- [Initial Setup of an Infrastructure](https://success.outsystems.com/Documentation/10/Managing_the_Applications_Lifecycle/Initial_Setup_of_an_Infrastructure)
+- [Microsoft Bot Framework](http://botframework.com)
+- [Bot Framework Emulator](http://docs.botframework.com/connector/tools/bot-framework-emulator/)
+- [Bot Builder SDK Azure Extensions](https://github.com/Microsoft/BotBuilder-Azure)
+- [Bot Builder for Node.js](https://docs.microsoft.com/en-us/bot-framework/dotnet/bot-builder-dotnet-quickstart)
+- [Bot Builder for .NET](https://docs.microsoft.com/en-us/bot-framework/dotnet/bot-builder-dotnet-quickstart)
+
+### Yoeman / Generators
+- [Yoeman](http://yeoman.io)
+- [Getting Started with Yeoman](http://yeoman.io)
+- [DarqueWarrior/generator-team](https://github.com/DarqueWarrior/generator-team)
+- [yo team](http://donovanbrown.com/post/yo-Team)
+- 
 
 ### Visual Studio
 - [Key concepts](https://www.visualstudio.com/en-us/docs/concepts)
