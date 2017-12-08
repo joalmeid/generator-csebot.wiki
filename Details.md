@@ -2,7 +2,7 @@ This project is [Yoeman](https://yoeman.io) Generator with CI/CD for [Microsoft 
 It started with a fork from [DarqueWarrior/generator-team](https://github.com/DarqueWarrior/generator-team) where [Donovan Brown](https://twitter.com/DonovanBrown) created an awesome yoeman generator for several languages and DevOps targeting different platforms.
 Based on this [yo team](http://donovanbrown.com/post/yo-Team) yoeman generator, I had the need to be able to speed up project kickoffs with botbuilder.
 
-> **CSE** stands for *Commercial Software Engineering*, the best team in Microsoft! 🥇 
+> **CSE** stands for *Commercial Software Engineering*, the best team in Microsoft! :)
 
 With Donovan's efforts in *yo team*, this projects inherit great features out of the box. The reflex of learning the true power of Yeoman. Also, this is a clear example how *open source* makes life easier for everyone!
 
