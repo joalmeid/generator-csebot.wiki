@@ -12,9 +12,9 @@ With Donovan's efforts in *yo team*, this projects inherit great features out of
    - **azure**: creates an Azure Service Endpoint
    - **build**: creates a CI build
    - **git**: clones the Git repo and adds & commits the initial files
-   - **bbv3-csharp**: scaffolds a Csharp (C#) Bot Framework application ([SDK 3.x](https://github.com/Microsoft/BotBuilder/releases))
-   - **bbv3-node**: scaffolds a Node.js Bot Framework application ([SDK 3.x](https://github.com/Microsoft/BotBuilder/releases))
-   - **bbv3-typescript**: scaffolds a Typescript Bot Framework application ([SDK 3.x](https://github.com/Microsoft/BotBuilder/releases))
+   - **bbv3-csharp**: scaffolds a Csharp (C#) Bot Framework application ([Botbuilder SDK v3.x](https://github.com/Microsoft/BotBuilder/releases))
+   - **bbv3-node**: scaffolds a Node.js Bot Framework application ([Botbuilder SDK v3.x](https://github.com/Microsoft/BotBuilder/releases))
+   - **bbv3-typescript**: scaffolds a Typescript Bot Framework application ([Botbuilder SDK v3.x](https://github.com/Microsoft/BotBuilder/releases))
    - **pipeline**: creates a CI build and CD release
    - **project**: creates the team project
    - **release**: creates a release
