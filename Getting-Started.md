@@ -2,7 +2,7 @@
 
 **generator-csebot** is the Yoeman Generator with CI/CD for [Microsoft Bot Framework](http://botframework.com) a.k.a BotBuilder (this project).
 
-## Installing yo and some generators
+## Installing *yo* and *csebot* generators
 First thing is to install **yo** using **npm**:
 
 ```Shell
