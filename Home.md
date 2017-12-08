@@ -8,6 +8,6 @@ I'm sharing this with the community - feel free to colaboration, raise [issues](
 >
 
 ## Wiki
- - [Getting Started](Getting-Started.md)
- - [Details](Details.md)
- - [Release Notes](Release-Notes.md)
+ - [Getting Started](Getting-Started)
+ - [Details](Details)
+ - [Release Notes](Release-Notes)
