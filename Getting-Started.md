@@ -1,6 +1,6 @@
-**yo** is the [Yeoman](https://yeoman.io) command line utility allowing the creation of projects utilizing scaffolding templates. Yo and the generators used are installed using npm.
+**yo** is the [Yeoman](http://yeoman.io) command line utility allowing the creation of projects utilizing scaffolding templates. Yo and the generators used are installed using npm.
 
-**generator-csebot** is the Yoeman Generator with CI/CD for [Microsoft Bot Framework](http://botframework.com) a.k.a BotBuilder (this project).
+**generator-csebot** is the Yeoman Generator with CI/CD for [Microsoft Bot Framework](http://botframework.com) a.k.a BotBuilder (this project).
 
 ## Installing *yo* and *csebot* generator
 First thing is to install **yo** using **npm**:

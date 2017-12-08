@@ -1,6 +1,6 @@
-This project is [Yoeman](https://yoeman.io) Generator with CI/CD for [Microsoft Bot Framework](http://botframework.com) a.k.a BotBuilder.
-It started with a fork from [DarqueWarrior/generator-team](https://github.com/DarqueWarrior/generator-team) where [Donovan Brown](https://twitter.com/DonovanBrown) created an awesome yoeman generator for several languages and DevOps targeting different platforms.
-Based on this [yo team](http://donovanbrown.com/post/yo-Team) yoeman generator, I had the need to be able to speed up project kickoffs with botbuilder.
+This project is [Yeoman](http://yeoman.io/) Generator with CI/CD for [Microsoft Bot Framework](http://botframework.com) a.k.a BotBuilder.
+It started with a fork from [DarqueWarrior/generator-team](https://github.com/DarqueWarrior/generator-team) where [Donovan Brown](https://twitter.com/DonovanBrown) created an awesome yeoman generator for several languages and DevOps targeting different platforms.
+Based on this [yo team](http://donovanbrown.com/post/yo-Team) yeoman generator, I had the need to be able to speed up project kickoffs with botbuilder.
 
 > **CSE** stands for *Commercial Software Engineering*, the best team in Microsoft! :)
 
