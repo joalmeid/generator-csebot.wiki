@@ -1,5 +1,3 @@
-# Getting Started with *generator-csebot*
-
 To use the main generator simply enter
 
 ```Shell
