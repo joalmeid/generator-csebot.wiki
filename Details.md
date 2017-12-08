@@ -19,5 +19,10 @@ With Donovan's efforts in *yo team*, this projects inherit great features out of
    - **project**: creates the team project
    - **release**: creates a release
 
+And it adds a few new features:
+- AppInsight is configured out of the box. AppSettings are created and fulfilled in deployed Azure App Services.
+- Bot storing state with [Bot Builder SDK Azure Extensions](https://github.com/Microsoft/BotBuilder-Azure), namely with [Azure Table Storage]. AppSettings, also created and fulfilled in deployed Azure App Services.
+
+ 
 You can get a list of all the sub generators by using the follow command
 yo -help
