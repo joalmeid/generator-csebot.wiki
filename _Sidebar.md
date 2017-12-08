@@ -1,6 +1,6 @@
 [[[images/sidebar-logo-bot-vs-horizontal.png|alt="CSE Bot Yoeman Generator"]]](https://github.com/joalmeid/generator-csebot)
 
-Documentation
+### Documentation
 ===============
 
  - [[Home]]
