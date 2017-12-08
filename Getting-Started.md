@@ -1,3 +1,14 @@
+yo is the Yeoman command line utility allowing the creation of projects utilizing scaffolding templates. Yo and the generators used are installed using npm.
+
+## Installing yo and some generators
+First thing is to install `yo` using `npm`:
+
+`npm install -g yo`
+
+Then install the `csebot` generator. All Generators are npm named packages. Search for it (use the name `generator-csebot`) by selecting "install a generator" menu option while running yo. To directly install the csebot generator:
+
+`npm install -g generator-csebot`
+
 To use the main generator simply enter
 
 ```Shell
@@ -7,12 +18,12 @@ To use the main generator simply enter
 If you want to use any of the sub generators individually simply add a : and the name of the desired sub generator.  For example to create a project type
 
 ```Shell
-   yo team:project
+   yo csebot:project
 ```
 
 Each generator will prompt you for the required information for that sub generator. If you prefer not to be prompted for values you can pass them all on the command line.  To learn which arguments each generator takes type --help after the generator name
 
-yo team:project --help
+yo csebot:project --help
 Usage:
 
 ```Shell
