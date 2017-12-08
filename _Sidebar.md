@@ -13,3 +13,4 @@ Documentation
 - [Key concepts](https://www.visualstudio.com/en-us/docs/concepts)
 - [Build and Release](https://www.visualstudio.com/en-us/docs/build/overview)
 - [Visual Studio Team Services](https://www.visualstudio.com/team-services/)
+- [Visual Studio Team Foundation Server](https://www.visualstudio.com/tfs/)
