@@ -5,7 +5,7 @@ First thing is to install **yo** using **npm**:
 
 `npm install -g yo`
 
-Then install the **csebot** generator. All Generators are npm named packages. Search for it (use the name *generator-csebot*) by selecting "install a generator" menu option while running yo. To directly install the csebot generator:
+Then install the **csebot** generator. All Generators are npm named packages. Search for it (use the term *generator-csebot*) by selecting "install a generator" menu option while running yo. To directly install the csebot generator:
 
 `npm install -g generator-csebot`
 
